@@ -1,0 +1,7 @@
+# Private, temporary UI research inputs. Never force-add these.
+design/private-play-reference/
+design/private-mockups/
+google_drive/
+
+# Local-only security review findings.
+SECURITY-AUDIT.md
